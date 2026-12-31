@@ -13,7 +13,7 @@ This project analysed banking campaign records to find what drove customers to s
 
 ## What I did
 
-- Analysed **11,000 banking campaign records** in Power BI and Excel.
+- Analysed **11,162 banking campaign records** in Power BI and Excel.
 - Compared subscription rates across customer groups and contact methods to identify conversion drivers.
 
 ## Key findings
@@ -29,6 +29,8 @@ Use targeted segmentation. Focus campaign effort first on prior responders, stud
 
 ## Files in this repository
 
-- `README.md` - this project write-up only.
-
-The original Power BI (.pbix) file and workbook are not included in this repository. This repository is a write-up of the work and its findings. It does not claim to contain the original dashboard file or data.
+- `README.md` - this project write-up.
+- `Bank Marketing Dataset Dashboard.pbix` - the original Power BI dashboard file for this project.
+- `Bank Marketing Dataset Dashboard Screenshot.JPG` - a screenshot of the dashboard.
+- `Bank Marketing Dataset Word.docx` - the written report for this project.
+- `Bank_Marketing_Presentation .pptx` - the presentation slides for this project.
