@@ -1,2 +1,34 @@
-# bank-term-deposit-campaign-analysis
-Power BI and Excel analysis of 11,000 banking campaign records and what drove term deposit subscriptions.
+# Bank Term Deposit Campaign Analysis
+
+Independent Project, 2026
+
+## Overview
+
+This project analysed banking campaign records to find what drove customers to subscribe to a term deposit. The aim was to show which groups and which contact methods converted best, so future campaigns could spend effort where it works.
+
+## Tools
+
+- Power BI (DAX, Power Query)
+- Microsoft Excel (Pivot Tables)
+
+## What I did
+
+- Analysed **11,000 banking campaign records** in Power BI and Excel.
+- Compared subscription rates across customer groups and contact methods to identify conversion drivers.
+
+## Key findings
+
+- The overall subscription rate was **47%**.
+- Customers who had responded to a prior campaign converted at **91%**, far above the overall rate.
+- Outreach by cellular phone had a **54%** success rate.
+- Students converted at **75%** and retirees at **66%**, both well above the overall rate.
+
+## Recommendation
+
+Use targeted segmentation. Focus campaign effort first on prior responders, students, and retirees, and favour cellular outreach, instead of spreading the same effort evenly across every customer.
+
+## Files in this repository
+
+- `README.md` - this project write-up only.
+
+The original Power BI (.pbix) file and workbook are not included in this repository. This repository is a write-up of the work and its findings. It does not claim to contain the original dashboard file or data.
