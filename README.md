@@ -4,7 +4,7 @@ Independent Project, 2026
 
 ## Overview
 
-This project analysed banking campaign records to find what drove customers to subscribe to a term deposit. The aim was to show which groups and which contact methods converted best, so future campaigns could spend effort where it works.
+This project analyzed banking campaign records to find what drove customers to subscribe to a term deposit. The aim was to show which groups and which contact methods converted best, so future campaigns could spend effort where it works.
 
 ## Tools
 
@@ -13,7 +13,7 @@ This project analysed banking campaign records to find what drove customers to s
 
 ## What I did
 
-- Analysed **11,162 banking campaign records** in Power BI and Excel.
+- Analyzed **11,162 banking campaign records** in Power BI and Excel.
 - Compared subscription rates across customer groups and contact methods to identify conversion drivers.
 
 ## Key findings
@@ -25,7 +25,7 @@ This project analysed banking campaign records to find what drove customers to s
 
 ## Recommendation
 
-Use targeted segmentation. Focus campaign effort first on prior responders, students, and retirees, and favour cellular outreach, instead of spreading the same effort evenly across every customer.
+Use targeted segmentation. Focus campaign effort first on prior responders, students, and retirees, and favor cellular outreach, instead of spreading the same effort evenly across every customer.
 
 ## Files in this repository
 
